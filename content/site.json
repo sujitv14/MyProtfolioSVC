@@ -1,0 +1,190 @@
+{
+  "meta": {
+    "title": "Prof. Sujit Chaudhari | Assistant Professor",
+    "description": "Teaching, research and publications of Prof. Sujit Chaudhari",
+    "footer": "Built with Next.js"
+  },
+  "theme": {
+    "primary": "#1e40af",
+    "accent": "#f59e0b",
+    "background": "light",
+    "font": "modern",
+    "layout": "centered",
+    "rounded": true,
+    "effect3d": "globe",
+    "spline": ""
+  },
+  "profile": {
+    "name": "Prof. Sujit Chaudhari",
+    "role": "Assistant Professor, CSE",
+    "institution": "GHRCEM, Jalgaon",
+    "tagline": "I teach data structures and machine learning, and I help students turn ideas into working projects.",
+    "photo": "/profile.jpg",
+    "email": "sujitkumar.chaudhari@raisoni.net",
+    "phone": "",
+    "location": "Jalgaon, MH, India",
+    "ctaText": "Get in touch",
+    "ctaLink": "#contact",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/sujit-chaudhari-769b392a3?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "about",
+      "type": "text",
+      "title": "About Me",
+      "visible": true,
+      "body": "I have 16 years of teaching experience in undergraduate and postgraduate computer science. Main area of focus on NLP,LLM",
+      "items": []
+    },
+    {
+      "id": "research",
+      "type": "tags",
+      "title": "Research Interests",
+      "visible": true,
+      "body": "",
+      "items": [
+        "Machine Learning",
+        "AI in Education",
+        "Natural Language Processing",
+        "Large Language Models",
+        "Small Language Models"
+      ]
+    },
+    {
+      "id": "experience",
+      "type": "timeline",
+      "title": "Experience",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Assistant Professor",
+          "subtitle": "G H Raisoni College of Engineering & Management, Jalgaon ",
+          "period": "2026 - Present",
+          "description": "Python"
+        },
+        {
+          "title": "Assistant Professor",
+          "subtitle": "NMIET, Pune",
+          "period": "2026-2026",
+          "description": "NLP"
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "type": "timeline",
+      "title": "Education",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Pursuing Ph.D. in Computer Science",
+          "subtitle": "SAGE",
+          "period": "",
+          "description": ""
+        },
+        {
+          "title": "M.Tech in IT",
+          "subtitle": "RGPV",
+          "period": "2014",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "courses",
+      "type": "cards",
+      "title": "Courses I Teach",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Machine Learning",
+          "description": "Supervised and unsupervised learning with weekly Python labs.",
+          "link": "",
+          "tags": [
+            "B.Tech",
+            "Semester 6"
+          ]
+        },
+        {
+          "title": "Data Structures",
+          "description": "Arrays to graphs, taught through visual problem solving.",
+          "link": "",
+          "tags": [
+            "B.Tech",
+            "Semester VII"
+          ]
+        },
+        {
+          "title": "LLM",
+          "description": "LLM",
+          "link": "",
+          "tags": [
+            "Workshop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "publications",
+      "type": "list",
+      "title": "Publications",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Personalised Feedback with Large Language Models in Programming Courses",
+          "subtitle": "International Conference on Computing Education",
+          "year": "2025",
+          "link": ""
+        },
+        {
+          "title": "Predicting Student Drop-out with Learning Analytics",
+          "subtitle": "Journal of Educational Technology",
+          "year": "2022",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "highlights",
+      "type": "stats",
+      "title": "Highlights",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "value": "16+",
+          "label": "Years teaching"
+        },
+        {
+          "value": "1500+",
+          "label": "Students taught"
+        },
+        {
+          "value": "5",
+          "label": "Research papers"
+        },
+        {
+          "value": "40",
+          "label": "Projects guided"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "title": "Contact",
+      "visible": true,
+      "body": "Happy to talk about collaborations, guest lectures and student projects.",
+      "items": []
+    }
+  ]
+}
